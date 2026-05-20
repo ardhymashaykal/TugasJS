@@ -1,0 +1,259 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Body */
+
+body {
+    background-color: #0f0f0f;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* Button */
+
+button {
+    background-color: #ff3c00;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #cc2f00;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* navbar baru */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(26, 26, 26, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid #ff3c00;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 30px;
+}
+
+
+nav span {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ff3c00;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+}
+
+/* efek hover garis */
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background: #ff3c00;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* semua secton */
+section {
+    padding: 60px 30px;
+}
+
+/* Hompej */
+#beranda {
+    padding-top: 120px;
+    text-align: left;
+    background: linear-gradient(180deg, #1a1a1a, #0f0f0f);
+}
+
+.hompej {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    margin-top: 20px;
+    margin-bottom: 60px;
+}
+
+.hompej-text {
+    flex: 1;
+}
+
+.hompej-text h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.hompej-text p {
+    margin-bottom: 20px;
+    color: #bbb;
+}
+
+.hompej-text a {
+    background-color: #ff3c00;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hompej-text a:hover {
+    background-color: #cc2f00;
+}
+
+.hompej-img {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hompej-img img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* produk */
+#produk {
+    margin-top: 100px;
+}
+
+#produk h2 {
+    margin-bottom: 10px;
+}
+
+/* table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+}
+
+th {
+    background-color: #ff3c00;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #141414;
+}
+
+/* popo up */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    color: white;
+    text-align: center;
+}
+
+.popup-content button {
+    margin: 5px;
+}
+
+/* cara pesen */
+#cara-pesan ol {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+#cara-pesan li {
+    margin-bottom: 15px;
+}
+
+/* kontak */
+#kontak ul {
+    margin: 15px 0;
+}
+
+#kontak li {
+    margin-bottom: 6px;
+}
+
+/* formulir */
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 5px;
+}
+
+form button {
+    margin-top: 10px;
+    width: 100%;
+}
+
+/* bawah */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1a1a1a;
+    border-top: 2px solid #ff3c00;
+    color: #aaa;
+    margin-top: 30px;
+}

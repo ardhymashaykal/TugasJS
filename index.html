@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bengkel Jaya Motor</title>
+    <link rel="stylesheet" href="gaya.css">
+</head>
+
+<body>
+
+<nav>
+    <span>🔧 Bengkel Jaya Motor</span>
+    <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#cara-pesan">Cara Pesan</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+    </ul>
+</nav>
+
+<section id="beranda">
+    <div class="hompej">
+        <div class="hompej-text">
+            <h1>Sparepart Lengkap,<br />Harga Ngebut</h1>
+            <p>Oli, busi, kampas rem, semua ready. Langsung kirim ke lokasi!</p>
+            <a href="#produk">Lihat Produk</a>
+        </div>
+        <div class="hompej-img">
+            <img src="foto/kiw.jpg" alt="Bengkel Motor" />
+        </div>
+    </div>
+</section>
+
+<section id="produk">
+    <h2>Produk Kami</h2>
+    <p>Kualitas terjamin — siap pakai!</p>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Nama Produk</th>
+                <th>Satuan</th>
+                <th>Harga</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>🔩 Busi NGK</td>
+                <td>per pcs</td>
+                <td>Rp 25.000</td>
+                <td>
+                    <button onclick="kurangItem('busi', 25000)">-</button>
+                    <span id="busi">0</span>
+                    <button onclick="tambahItem('busi', 25000)">+</button>
+                </td>
+            </tr>
+            <tr>
+                <td>🛢️ Oli Mesin</td>
+                <td>per botol</td>
+                <td>Rp 45.000</td>
+                <td>
+                    <button onclick="kurangItem('oli', 45000)">-</button>
+                    <span id="oli">0</span>
+                    <button onclick="tambahItem('oli', 45000)">+</button>
+                </td>
+            </tr>
+            <tr>
+                <td>🛞 Ban Luar</td>
+                <td>per pcs</td>
+                <td>Rp 150.000</td>
+                <td>
+                    <button onclick="kurangItem('ban', 150000)">-</button>
+                    <span id="ban">0</span>
+                    <button onclick="tambahItem('ban', 150000)">+</button>
+                </td>
+            </tr>
+            <tr>
+                <td>⚙️ Rantai Motor</td>
+                <td>per set</td>
+                <td>Rp 120.000</td>
+                <td>
+                    <button onclick="kurangItem('rantai', 120000)">-</button>
+                    <span id="rantai">0</span>
+                    <button onclick="tambahItem('rantai', 120000)">+</button>
+                </td>
+            </tr>
+            <tr>
+                <td>🔋 Aki Motor</td>
+                <td>per unit</td>
+                <td>Rp 200.000</td>
+                <td>
+                    <button onclick="kurangItem('aki', 200000)">-</button>
+                    <span id="aki">0</span>
+                    <button onclick="tambahItem('aki', 200000)">+</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Total Belanja: Rp <span id="total">0</span></h3>
+    <button onclick="tampilkanStruk()">🛒 Checkout</button>
+</section>
+
+<section id="cara-pesan">
+    <h2>Cara Pemesanan</h2>
+    <p>Cepat & praktis!</p>
+    <ol>
+        <li>
+            <strong>Pilih Produk</strong>
+            <p>Lihat daftar sparepart dan klik tombol Tambah.</p>
+        </li>
+        <li>
+            <strong>Hubungi via WhatsApp</strong>
+            <p>Kirim pesanan ke nomor 0812-3456-7890.</p>
+        </li>
+        <li>
+            <strong>Konfirmasi Pesanan</strong>
+            <p>Kami konfirmasi stok dan total harga.</p>
+        </li>
+        <li>
+            <strong>Pengiriman</strong>
+            <p>Barang dikirim cepat. Bisa bayar di tempat.</p>
+        </li>
+    </ol>
+</section>
+
+<section id="kontak">
+    <h2>Hubungi Kami 📞</h2>
+    <p>Ada pertanyaan? Kirim pesan di bawah ini.</p>
+
+    <h3>Informasi Bengkel</h3>
+    <ul>
+        <li>📍 Jl. Raya Otomotif No. 21, Bogor</li>
+        <li>📱 WhatsApp: 0812-3456-7890</li>
+        <li>📧 bengkeljayamotor@gmail.com</li>
+        <li>⏰ Senin–Sabtu, 08.00–20.00 WIB</li>
+    </ul>
+
+    <div>
+        <p><strong>Lebih lanjut soal kami, klik di sini:</strong></p>
+        <div>
+            <a href="https://instagram.com"><img src="foto/ig.jpg" alt="Instagram" width="50"/></a>
+            <a href="https://tiktok.com"><img src="foto/tiktok.jpg" alt="TikTok" width="50" /></a>
+            <a href="https://shopee.co.id/"><img src="foto/shopee.jpg" alt="Shopee" width="50" /></a>
+        </div>
+    </div>
+
+    <form id="form-kontak">
+        <label for="nama">Nama Lengkap</label><br />
+        <input type="text" id="nama" name="nama" placeholder="Contoh: Budi Santoso" required />
+
+        <br /><br />
+
+        <label for="telepon">Nomor WhatsApp</label><br />
+        <input type="tel" id="telepon" name="telepon" placeholder="Contoh: 08123456789" required />
+
+        <br /><br />
+
+        <label for="pesan">Pesan</label><br />
+        <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesanan kamu di sini..." required></textarea>
+
+        <br /><br />
+
+        <button type="submit">📩 Kirim Pesan</button>
+        <p id="pesan-sukses" style="display:none; margin-top:12px; color:#ff3c00; font-weight:bold;">
+            ✅ Pesan berhasil dikirim! Kami akan segera menghubungi kamu.
+        </p>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 Bengkel Jaya Motor — Bogor</p>
+    <p>Dibuat dengan <strong>HTML, CSS & JavaScript</strong> 🔥</p>
+</footer>
+
+<!-- Popup Struk -->
+<div id="popupStruk" class="popup">
+    <div class="popup-content">
+        <h2>🧾 Struk Belanja</h2>
+        <div id="isiStruk"></div>
+        <h3>Total: Rp <span id="totalStruk"></span></h3>
+        <button onclick="prosesCheckout()">✅ Checkout</button>
+        <button onclick="tutupPopup()">❌ Batal</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
